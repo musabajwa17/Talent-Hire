@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OndaClock </title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Font Awesome CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+
+</head>
+<body class="bg-white">
+
+  <!--/////////////////////////////////////// Navbar -->
+ <nav class="border-b">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between h-16 items-center">
+        <!-- Logo -->
+        <div class="flex items-center">
+          <span class="text-2xl font-bold">
+            <span class="text-blue-900">Onda</span><span class="text-cyan-400">clock</span>
+          </span>
+        </div>
+
+        <!-- Desktop Menu -->
+        <div class="hidden md:flex space-x-8 items-center">
+          <a href="index.html" class="text-blue-600 font-medium">Home</a>
+          <a href="categories.html" class="text-gray-800">Categories</a>
+          <a href="services.html" class="text-gray-800">Services</a>
+        <div class="flex space-x-4 items-center">
+    <a href="clientProfile.html" class="cursor-pointer">
+        <img src="assets/icon1.png" alt="user" class="w-5 h-5">
+    </a>
+    <a href="chat.html" class="cursor-pointer">
+        <img src="assets/icon2.png" alt="msg" class="w-5 h-5">
+    </a>
+    <div class="relative">
+        <img src="assets/icon3.png" alt="Notifications" class="w-5 h-5 cursor-pointer" id="notificationsIcon">
+        <div id="notificationsDropdown" class="absolute top-full right-0 mt-2 w-48 bg-white border border-gray-200 rounded-md shadow-md hidden">
+            <ul class="py-2">
+                <li><a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Notification 1</a></li>
+                <li><a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Notification 2</a></li>
+                <li><a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Notification 3</a></li>
+                </ul>
+        </div>
+    </div>
+</div>
+        </div>
+
+        <!-- Mobile Hamburger -->
+        <div class="md:hidden flex items-center">
+          <button id="menu-btn" class="focus:outline-none">
+            <svg class="w-6 h-6 text-gray-800" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="md:hidden hidden px-4 pb-4">
+      <a href="index.html" class="block py-2 text-blue-600 font-medium">Home</a>
+      <a href="categories.html" class="block py-2 text-gray-800">Categories</a>
+      <a href="services.html" class="block py-2 text-gray-800">Services</a>
+      <div class="flex space-x-4 py-2 text-gray-600 text-lg">
+        <img src="assets/icon1.png" alt="Cart" class="w-5 h-5">
+  <img src="assets/icon2.png" alt="User" class="w-5 h-5">
+  <img src="assets/icon3.png" alt="Notifications" class="w-5 h-5">
+      </div>
+    </div>
+  </nav>
+<!--/////////////////////////////////// cart section -->
+  
+<div class="max-w-4xl mx-auto p-6 bg-white  mt-10 mb-10">
+
+  <!-- Step Progress -->
+<div class="flex flex-wrap justify-center space-x-6 mb-8">
+  <div class="flex items-center mb-4 sm:mb-0">
+    <div class="w-10 h-10 rounded-full bg-blue-500 text-white flex items-center justify-center">1</div>
+    <p class="ml-2 text-blue-500">Basic Information</p>
+  </div>
+  <div class="flex items-center mb-4 sm:mb-0">
+    <div class="w-10 h-10 rounded-full bg-blue-500 text-white flex items-center justify-center">2</div>
+    <p class="ml-2 text-blue-500">Work Details</p>
+  </div>
+  <div class="flex items-center mb-4 sm:mb-0">
+    <div class="w-10 h-10 rounded-full bg-blue-500 text-white flex items-center justify-center">2</div>
+    <p class="ml-2 text-blue-500">Payment Method</p>
+  </div>
+</div>
+
+
+  <!-- Form Content -->
+ <div class=" py-10">
+    <div class="max-w-3xl mx-auto space-y-8">
+        <div class="flex flex-col md:flex-row justify-center gap-6">
+            <div class="bg-white rounded-lg shadow-md p-4 flex items-center justify-between w-full md:w-auto">
+                <div class="flex items-center gap-4">
+                    <input type="radio" id="paypal" name="payment_method" class="mr-2">
+                    <label for="paypal" class="flex items-center gap-1">
+                    </label>
+                </div>
+                <img src="assets/paypalb.png" alt="Credit Card Logos" class="h-6">
+            </div>
+
+            <div class="bg-white rounded-lg shadow-md p-4 flex items-center justify-between w-full md:w-auto">
+                <div class="flex items-center gap-4">
+                    <input type="radio" id="googlepay" name="payment_method" class="mr-2">
+                    <label for="googlepay" class="flex items-center gap-1">
+                    </label>
+                </div>
+                <div>
+                    <img src="assets/googlepay.png" alt="Google Pay Logo" class="h-6">
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-md p-4 flex items-center justify-between w-full md:w-auto">
+                <div class="flex items-center gap-4">
+                    <input type="radio" id="mastercard" name="payment_method" class="mr-2" checked>
+                </div>
+                <img src="assets/paypal.png" alt="MasterCard Logo" class="h-6">
+            </div>
+        </div>
+
+        <div class="bg-white rounded-lg shadow-md p-6">
+            <h2 class="text-xl font-semibold mb-6">Order Summary</h2>
+            <div class="grid grid-cols-2 gap-4 mb-4">
+                <div>Initial Payment</div>
+                <div class="text-right">$50.00</div>
+                <div>Quoted Payment</div>
+                <div class="text-right">$200.00</div>
+                <div>Tax</div>
+                <div class="text-right">$0.00</div>
+            </div>
+            <hr class="my-4">
+            <div class="grid grid-cols-2 gap-4 font-semibold">
+                <div>Total</div>
+                <div class="text-right">$250.00</div>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-lg shadow-md p-6 space-y-4">
+            <h2 class="text-xl font-semibold">Master Card</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div>
+                    <label for="cardholder_name" class="block text-sm font-medium text-gray-700">Card Holder Name</label>
+                    <input type="text" id="cardholder_name" placeholder="Enter Card Holder Name" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm">
+                </div>
+                <div>
+                    <label for="card_number" class="block text-sm font-medium text-gray-700">Card Number</label>
+                    <input type="text" id="card_number" placeholder="Enter 16 Digit Code" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm">
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div>
+                    <label for="expiry_date" class="block text-sm font-medium text-gray-700">Expiry Date</label>
+                    <input type="text" id="expiry_date" placeholder="MM/YY" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm">
+                </div>
+                <div>
+                    <label for="cvv" class="block text-sm font-medium text-gray-700">CVV</label>
+                    <input type="text" id="cvv" placeholder="123" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm">
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="grid grid-cols-2 gap-4 font-semibold">
+                <div>Total</div>
+                <div class="text-right">$250.00</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    
+
+    <!-- Submit Section -->
+    <div class="flex justify-between items-center mt-5 mb-6">
+      <a href="cart.html" class="text-blue-500 hover:text-blue-700 font-semibold text-lg">
+        &#8592; Back
+      </a>
+      <a href="" class="bg-blue-500 text-white px-4 py-2 rounded-md hover:bg-blue-600 transition">
+        Submit
+      </a>
+    </div>
+  </div>
+</div>
+
+
+  <!-- js -->
+<script src="js/script.js"></script>
+
+</body>
+</html>

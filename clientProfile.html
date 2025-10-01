@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OndaClock </title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Font Awesome CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+
+</head>
+<body class="bg-white">
+
+  <!--/////////////////////////////////////// Navbar -->
+  <nav class="border-b">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between h-16 items-center">
+        <!-- Logo -->
+        <div class="flex items-center">
+          <span class="text-2xl font-bold">
+            <span class="text-blue-900">Onda</span><span class="text-cyan-400">clock</span>
+          </span>
+        </div>
+
+        <!-- Desktop Menu -->
+        <div class="hidden md:flex space-x-8 items-center">
+          <a href="index.html" class="text-blue-600 font-medium">Home</a>
+          <a href="categories.html" class="text-gray-800">Categories</a>
+          <a href="services.html" class="text-gray-800">Services</a>
+        <div class="flex space-x-4 items-center">
+    <a href="clientProfile.html" class=" text-blue-500 cursor-pointer">
+        <img src="assets/icon1.png" alt="user" class="w-5 h-5 ">
+    </a>
+    <a href="chat.html" class="cursor-pointer">
+        <img src="assets/icon2.png" alt="msg" class="w-5 h-5">
+    </a>
+    <div class="relative">
+        <img src="assets/icon3.png" alt="Notifications" class="w-5 h-5 cursor-pointer" id="notificationsIcon">
+        <div id="notificationsDropdown" class="absolute top-full right-0 mt-2 w-48 bg-white border border-gray-200 rounded-md shadow-md hidden">
+            <ul class="py-2">
+                <li><a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Notification 1</a></li>
+                <li><a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Notification 2</a></li>
+                <li><a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Notification 3</a></li>
+                </ul>
+        </div>
+    </div>
+</div>
+        </div>
+
+        <!-- Mobile Hamburger -->
+        <div class="md:hidden flex items-center">
+          <button id="menu-btn" class="focus:outline-none">
+            <svg class="w-6 h-6 text-gray-800" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="md:hidden hidden px-4 pb-4">
+      <a href="index.html" class="block py-2 text-blue-600 font-medium">Home</a>
+      <a href="categories.html" class="block py-2 text-gray-800">Categories</a>
+      <a href="services.html" class="block py-2 text-gray-800">Services</a>
+      <div class="flex space-x-4 py-2 text-gray-600 text-lg">
+        <img src="assets/icon1.png" alt="Cart" class="w-5 h-5">
+  <img src="assets/icon2.png" alt="User" class="w-5 h-5">
+  <img src="assets/icon3.png" alt="Notifications" class="w-5 h-5">
+      </div>
+    </div>
+  </nav>
+<!--/////////////////////////////////// hero section -->
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+<div class="profile-container bg-[#277BC0] rounded-lg p-6 md:p-[4rem] flex md:items-center relative flex-col md:flex-row">
+    <div class="profile-picture-container relative mb-4 md:mb-0">
+        <div class="rounded-full overflow-hidden w-20 h-20 md:w-24 md:h-24 border-4 border-white">
+            <img src="assets/profille.png" alt="Profile Picture" class="w-full h-full object-cover">
+        </div>
+       <label for="profileImageInput" class="camera-icon absolute bottom-0 right-0 bg-blue-500 border-2 border-white rounded-full cursor-pointer flex items-center justify-center w-6 h-6 md:w-8 md:h-8">
+    <i class="fas fa-camera text-white text-sm md:text-base"></i>
+</label>
+        <input type="file" class="hidden" id="profileImageInput">
+    </div>
+
+    <div class="ml-0 md:ml-4 text-white flex-grow text-center md:text-left">
+        <h2 class="text-lg md:text-xl font-semibold">Joe Smith</h2>
+        <p class="text-xs md:text-sm text-gray-200">AC Repair | Mechanics | Painter</p>
+
+        <div class="mt-2 flex items-center justify-center md:justify-start space-x-2 md:space-x-4">
+            <div class="flex items-center">
+                <i class="fas fa-crown text-yellow-400 text-sm"></i>
+                <span class="ml-1 md:ml-2 text-xs md:text-sm">Top Fixer</span>
+            </div>
+            <div class="w-px h-3 md:h-4 bg-white opacity-50"></div>
+            <div class="flex items-center">
+                <i class="fas fa-star text-yellow-400 text-sm"></i>
+                <span class="ml-1 md:ml-2 text-xs md:text-sm">4.0 Rating</span>
+            </div>
+            <div class="w-px h-3 md:h-4 bg-white opacity-50"></div>
+            <div class="flex items-center">
+                <i class="fas fa-sticky-note text-yellow-400 text-sm"></i>
+                <span class="ml-1 md:ml-2 text-xs md:text-sm">250 Tasks</span>
+            </div>
+        </div>
+    </div>
+
+  <button id="editProfileButton" class="absolute top-2 right-2 md:top-6 md:right-6 bg-white text-[#277BC0] px-3 py-2 md:px-5 md:py-3 rounded text-xs md:text-sm font-medium">
+        Edit Profile
+    </button>
+<!-- //////////////edit model -->
+ <div id="editProfileModal" class="fixed top-0 left-0 w-full h-full flex items-center justify-center bg-black bg-opacity-50 z-50 hidden">
+    <div class="bg-white rounded-xl shadow-2xl w-full max-w-md p-6 transform scale-0 transition-transform duration-300 ease-in-out" id="modalContent">
+        <button id="closeModalButton" class="absolute top-4 right-4 text-gray-500 hover:text-gray-700">
+            <i class="fas fa-times w-6 h-6"></i>
+        </button>
+
+        <div class="space-y-6">
+           <div class="flex flex-col items-center">
+    <div class="relative w-24 h-24 rounded-full border-2 border-dashed border-gray-400 flex items-center justify-center cursor-pointer">
+        <i class="fas fa-camera text-gray-500"></i>
+        <input type="file" accept="image/*" class="absolute inset-0 opacity-0 cursor-pointer" id="profilePictureInput">
+    </div>
+    <p class="mt-2 text-sm text-gray-500">Upload Profile Picture</p>
+</div>
+
+            <div class="space-y-4">
+                <div>
+                    <label for="name" class="block text-sm font-medium text-gray-700 flex items-center gap-2">
+                        Name
+                    </label>
+                    <input type="text" id="name" placeholder="Enter your name" class="mt-1 w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm">
+                </div>
+                <div>
+                    <label for="category" class="block text-sm font-medium text-gray-700 flex items-center gap-2">
+                        Select Category
+                    </label>
+                    <select class="mt-1 block w-full bg-white border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm" id="categorySelect">
+                        <option>Category 1</option>
+                        <option>Category 2</option>
+                        <option>Category 3</option>
+                    </select>
+                </div>
+            </div>
+
+            <button id="saveButton" class="w-full bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline">Save</button>
+        </div>
+    </div>
+</div>
+
+
+</div>
+<!--///////////////// dropdowns sectionss -->
+ <div class="container mx-auto p-4">
+        <div class="bg-white rounded-md shadow-md">
+            <div class="p-4 border-b border-gray-200">
+                <h2 class="text-lg font-semibold text-gray-700">General Settings</h2>
+            </div>
+            <div class="divide-y divide-gray-200">
+                <div class="relative">
+                    <button id="account-info-trigger" class="flex items-center justify-between w-full p-4 hover:bg-gray-50" onclick="toggleDropdown('account-info-dropdown')">
+                        <div class="flex items-center">
+                            <i class="fa-solid fa-user mr-2 text-gray-500"></i>
+                            <span class="text-gray-700">Account Info</span>
+                        </div>
+                        <i class="fa-solid fa-chevron-down text-gray-500 transition-transform"></i>
+                    </button>
+                    <div id="account-info-dropdown" class="hidden absolute top-full left-0 w-full bg-gray-50 border-t border-gray-200 rounded-b-md shadow-inner z-10">
+                        <div class="p-4 text-gray-600 text-sm">
+                            <p><strong>Username:</strong> JohnDoe</p>
+                            <p><strong>Email:</strong> john.doe@example.com</p>
+                            <p><strong>Password:</strong> ********</p>
+                            <a href="#" class="text-blue-500 hover:underline">Edit Account</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <button id="location-trigger" class="flex items-center justify-between w-full p-4 hover:bg-gray-50" onclick="toggleDropdown('location-dropdown')">
+                        <div class="flex items-center">
+                            <i class="fa-solid fa-location-dot mr-2 text-gray-500"></i>
+                            <span class="text-gray-700">Location</span>
+                        </div>
+                        <i class="fa-solid fa-chevron-down text-gray-500 transition-transform"></i>
+                    </button>
+                    <div id="location-dropdown" class="hidden absolute top-full left-0 w-full bg-gray-50 border-t border-gray-200 rounded-b-md shadow-inner z-10">
+                        <div class="p-4 text-gray-600 text-sm">
+                            <p><strong>Current City:</strong> Islamabad</p>
+                            <p><strong>Country:</strong> Pakistan</p>
+                            <a href="#" class="text-blue-500 hover:underline">Edit Location</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="p-4 border-b border-gray-200 mt-6">
+                <h2 class="text-lg font-semibold text-gray-700">App Settings</h2>
+            </div>
+            <div class="divide-y divide-gray-200">
+                <div class="relative">
+                    <button id="my-services-trigger" class="flex items-center justify-between w-full p-4 hover:bg-gray-50" onclick="toggleDropdown('my-services-dropdown')">
+                        <div class="flex items-center">
+                            <i class="fa-solid fa-list-check mr-2 text-gray-500"></i>
+                            <span class="text-gray-700">My Services</span>
+                        </div>
+                        <i class="fa-solid fa-chevron-down text-gray-500 transition-transform"></i>
+                    </button>
+                    <div id="my-services-dropdown" class="hidden absolute top-full left-0 w-full bg-gray-50 border-t border-gray-200 rounded-b-md shadow-inner z-10">
+                        <div class="p-4 text-gray-600 text-sm">
+                            <p><strong>Current Plan:</strong> Basic</p>
+                            <ul>
+                                <li>Service A</li>
+                                <li>Service B</li>
+                            </ul>
+                            <a href="#" class="text-blue-500 hover:underline">Manage Services</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <button id="notifications-trigger" class="flex items-center justify-between w-full p-4 hover:bg-gray-50" onclick="toggleDropdown('notifications-dropdown')">
+                        <div class="flex items-center">
+                            <i class="fa-solid fa-bell mr-2 text-gray-500"></i>
+                            <span class="text-gray-700">Notifications</span>
+                        </div>
+                        <i class="fa-solid fa-chevron-down text-gray-500 transition-transform"></i>
+                    </button>
+                    <div id="notifications-dropdown" class="hidden absolute top-full left-0 w-full bg-gray-50 border-t border-gray-200 rounded-b-md shadow-inner z-10">
+                        <div class="p-4 text-gray-600 text-sm">
+                            <p><strong>Email Notifications:</strong> Enabled</p>
+                            <p><strong>Push Notifications:</strong> Disabled</p>
+                            <a href="#" class="text-blue-500 hover:underline">Manage Notifications</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <button id="manage-reviews-trigger" class="flex items-center justify-between w-full p-4 hover:bg-gray-50" onclick="toggleDropdown('manage-reviews-dropdown')">
+                        <div class="flex items-center">
+                            <i class="fa-solid fa-star mr-2 text-gray-500"></i>
+                            <span class="text-gray-700">Manage Reviews</span>
+                        </div>
+                        <i class="fa-solid fa-chevron-down text-gray-500 transition-transform"></i>
+                    </button>
+                    <div id="manage-reviews-dropdown" class="hidden absolute top-full left-0 w-full bg-gray-50 border-t border-gray-200 rounded-b-md shadow-inner z-10">
+                        <div class="p-4 text-gray-600 text-sm">
+                            <p><strong>Total Reviews:</strong> 15</p>
+                            <p><strong>Average Rating:</strong> 4.8/5</p>
+                            <a href="#" class="text-blue-500 hover:underline">View Reviews</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    </div>
+  </section>
+
+  <!-- js -->
+<script src="js/script.js"></script>
+<script src="js/clientProfile.js"></script>
+
+</body>
+</html>

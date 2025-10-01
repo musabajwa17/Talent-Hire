@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OndaClock </title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="h-screen w-screen flex items-center justify-center bg-cover bg-center" style="background-image: url('assets/login-bg.png')">
+
+  <!-- Overlay Login Card -->
+  <div class="bg-white/70 backdrop-blur-md rounded-xl p-6 sm:p-8 w-[90%] max-w-sm text-center shadow-lg">
+    <h2 class="text-xl font-bold text-gray-800 mb-6">Welcome</h2>
+
+    <!-- Form -->
+    <form action="dashboard.html" method="POST" class="flex flex-col gap-4 text-left">
+      <div>
+        <input type="email" placeholder="Email" required
+               class="w-full px-4 py-2 border border-gray-400 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500" />
+      </div>
+
+      <div>
+        <input type="password" placeholder="Password" required
+               class="w-full px-4 py-2 border border-gray-400 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500" />
+      </div>
+
+      <div class="flex items-center justify-between text-sm">
+        <label class="flex items-center gap-1">
+          <input type="checkbox" class="accent-blue-600">
+          Remember me
+        </label>
+        <a href="#" class="text-[#277BC0] hover:underline">Forgot Password?</a>
+      </div>
+
+      <button type="submit"
+              class="w-full bg-[#277BC0] hover:bg-blue-700 text-white py-3 rounded-md font-medium transition">
+        Login
+      </button>
+    </form>
+
+    <p class="text-sm text-gray-700 mt-4 text-center">
+      Already have an account?
+      <a href="signup.html" class="text-[#277BC0] font-medium hover:underline">Sign up</a>
+    </p>
+  </div>
+
+</body>
+</html>

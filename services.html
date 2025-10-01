@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OndaClock </title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Font Awesome CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+ <style>
+        .tab.active {
+            color: #277BC0; /* Blue color for active tab */
+            border-bottom: 2px solid #277BC0;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body class="bg-white">
+
+  <!--/////////////////////////////////////// Navbar -->
+  <nav class="border-b">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between h-16 items-center">
+        <!-- Logo -->
+        <div class="flex items-center">
+          <span class="text-2xl font-bold">
+            <span class="text-blue-900">Onda</span><span class="text-cyan-400">clock</span>
+          </span>
+        </div>
+
+        <!-- Desktop Menu -->
+        <div class="hidden md:flex space-x-8 items-center">
+          <a href="index.html" class="text-blue-600 font-medium">Home</a>
+          <a href="categories.html" class="text-gray-800">Categories</a>
+          <a href="services.html" class="text-gray-800">Services</a>
+        <div class="flex space-x-4 items-center">
+    <a href="clientProfile.html" class="cursor-pointer">
+        <img src="assets/icon1.png" alt="user" class="w-5 h-5">
+    </a>
+    <a href="chat.html" class="cursor-pointer">
+        <img src="assets/icon2.png" alt="msg" class="w-5 h-5">
+    </a>
+    <div class="relative">
+        <img src="assets/icon3.png" alt="Notifications" class="w-5 h-5 cursor-pointer" id="notificationsIcon">
+        <div id="notificationsDropdown" class="absolute top-full right-0 mt-2 w-48 bg-white border border-gray-200 rounded-md shadow-md hidden">
+            <ul class="py-2">
+                <li><a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Notification 1</a></li>
+                <li><a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Notification 2</a></li>
+                <li><a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Notification 3</a></li>
+                </ul>
+        </div>
+    </div>
+</div>
+        </div>
+
+        <!-- Mobile Hamburger -->
+        <div class="md:hidden flex items-center">
+          <button id="menu-btn" class="focus:outline-none">
+            <svg class="w-6 h-6 text-gray-800" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="md:hidden hidden px-4 pb-4">
+      <a href="index.html" class="block py-2 text-blue-600 font-medium">Home</a>
+      <a href="categories.html" class="block py-2 text-gray-800">Categories</a>
+      <a href="services.html" class="block py-2 text-gray-800">Services</a>
+      <div class="flex space-x-4 py-2 text-gray-600 text-lg">
+        <img src="assets/icon1.png" alt="Cart" class="w-5 h-5">
+  <img src="assets/icon2.png" alt="User" class="w-5 h-5">
+  <img src="assets/icon3.png" alt="Notifications" class="w-5 h-5">
+      </div>
+    </div>
+  </nav>
+<!--/////////////////////////////////// hero section -->
+<section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+  <div class="bg-[#277BC0] rounded-lg flex flex-col lg:flex-row items-center justify-between px-4 sm:px-6 md:px-10 lg:px-[60px] lg:pr-0 pt-8">
+    <!-- Left Content -->
+    <div class="text-white mb-6 lg:mb-0 lg:w-1/2">
+      <h2 class="text-4xl font-bold mb-2">Services</h2>
+      <p class="mb-4">Get an exclusive 30% OFF on all mechanical services.</p>
+      <button class="bg-white text-blue-600 px-5 py-2 rounded font-medium">Book Now</button>
+    </div>
+    <!-- Right Image -->
+    <div class="lg:w-1/2 flex justify-center">
+      <img src="assets/warning.png" alt="Worker" class="w-[12rem] h-auto" />
+    </div>
+  </div>
+
+  <!-- Tabs -->
+  <div class="container mx-auto p-4">
+    <div class="flex flex-wrap space-x-0 sm:space-x-4 mb-6 justify-center sm:justify-start">
+      <button class="tab upcoming-tab py-2 px-6 focus:outline-none border-b-2 border-transparent sm:border-b-0 sm:hover:border-blue-600" data-tab="upcoming">Upcoming</button>
+      <button class="tab ongoing-tab py-2 px-6 focus:outline-none border-b-2 border-transparent sm:border-b-0 sm:hover:border-blue-600" data-tab="ongoing">Ongoing</button>
+      <button class="tab completed-tab py-2 px-6 focus:outline-none border-b-2 border-transparent sm:border-b-0 sm:hover:border-blue-600" data-tab="completed">Completed</button>
+    </div>
+
+    <div id="content-area">
+      <!-- Upcoming -->
+      <div id="upcoming" class="space-y-4">
+        <div class="bg-[#277BC01A] rounded-lg shadow overflow-hidden">
+          <div class="p-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+            <div class="flex items-center space-x-4 flex-1 min-w-0">
+              <div class="w-16 h-16 overflow-hidden rounded">
+                <img src="assets/profilee.png" alt="Profile" class="w-full h-full object-cover" />
+              </div>
+              <div class="min-w-0">
+                <h3 class="text-lg font-semibold text-[#277BC0] truncate">AC Repair Service</h3>
+                <p class="text-sm text-gray-600 truncate">John Doe</p>
+                <p class="text-sm text-gray-600 truncate">City, Country</p>
+              </div>
+            </div>
+            <div class="flex flex-col space-y-2 items-start sm:items-end min-w-[150px]">
+              <p class="text-sm text-gray-500 whitespace-nowrap">02 Feb, 22 at 8:30 AM</p>
+              <div class="flex space-x-2">
+                <button class="bg-white text-blue-500 border border-blue-500 rounded-md py-2 px-4 text-sm hover:bg-blue-50">Reject</button>
+                <button class="bg-[#277BC0] text-white rounded-md py-2 px-4 text-sm hover:bg-blue-600 focus:outline-none">Accept</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Second card similar to first -->
+        <div class="bg-[#277BC01A] rounded-lg shadow overflow-hidden">
+          <div class="p-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+            <div class="flex items-center space-x-4 flex-1 min-w-0">
+              <div class="w-16 h-16 overflow-hidden rounded">
+                <img src="assets/profilee.png" alt="Profile" class="w-full h-full object-cover" />
+              </div>
+              <div class="min-w-0">
+                <h3 class="text-lg font-semibold text-[#277BC0] truncate">Plumbing Issue</h3>
+                <p class="text-sm text-gray-600 truncate">Jane Smith</p>
+                <p class="text-sm text-gray-600 truncate">Town, State</p>
+              </div>
+            </div>
+            <div class="flex flex-col space-y-2 items-start sm:items-end min-w-[150px]">
+              <p class="text-sm text-gray-500 whitespace-nowrap">02 Feb, 22 at 8:30 AM</p>
+              <div class="flex space-x-2">
+                <button class="bg-white text-blue-500 border border-blue-500 rounded-md py-2 px-4 text-sm hover:bg-blue-50">Reject</button>
+                <button class="bg-[#277BC0] text-white rounded-md py-2 px-4 text-sm hover:bg-blue-600 focus:outline-none">Accept</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ongoing -->
+      <div id="ongoing" class="hidden space-y-4">
+        <div class="bg-[#277BC01A] rounded-lg shadow overflow-hidden">
+          <div class="p-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+            <div class="flex items-center space-x-4 flex-1 min-w-0">
+              <div class="w-16 h-16 overflow-hidden ">
+                <img src="assets/profilee.png" alt="Profile" class="w-full h-full object-cover" />
+              </div>
+              <div class="min-w-0">
+                <h3 class="text-lg font-semibold text-gray-800 truncate">Electrical Wiring</h3>
+                <p class="text-sm text-gray-600 truncate">Peter Jones</p>
+                <p class="text-sm text-gray-600 truncate">District, Region</p>
+              </div>
+            </div>
+            <div class="flex flex-col space-y-1 items-start sm:items-end min-w-[150px]">
+              <!-- Badge -->
+              <div class="inline-flex items-center space-x-2 bg-blue-100 text-blue-700 rounded-md px-3 py-1 w-max">
+                <span class="w-3 h-3 bg-blue-600 rounded-full inline-block"></span>
+                <span class="font-semibold text-sm">7 Schedule</span>
+              </div>
+              <!-- Date below badge -->
+              <p class="text-sm text-gray-500 mt-1 whitespace-nowrap">02 Feb, 22 at 9:15 AM</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Completed -->
+      <div id="completed" class="hidden space-y-4">
+        <div class="bg-[#277BC01A] rounded-lg shadow overflow-hidden">
+          <div class="p-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+            <div class="flex items-center space-x-4 flex-1 min-w-0">
+              <div class="w-16 h-16 overflow-hidden ">
+                <img src="assets/profilee.png" alt="Profile" class="w-full h-full object-cover" />
+              </div>
+              <div class="min-w-0">
+                <h3 class="text-lg font-semibold text-gray-800 truncate">Painting Job</h3>
+                <p class="text-sm text-gray-600 truncate">Laura Williams</p>
+                <p class="text-sm text-gray-600 truncate">Area, Territory</p>
+              </div>
+            </div>
+            <div class="flex flex-col space-y-1 items-start sm:items-end min-w-[150px]">
+              <!-- Badge -->
+              <div class="inline-flex items-center space-x-2 bg-blue-100 text-blue-700 rounded-md px-3 py-1 w-max">
+                <span class="w-3 h-3 bg-blue-600 rounded-full inline-block"></span>
+                <span class="font-semibold text-sm">Completed</span>
+              </div>
+              <!-- Date below badge -->
+              <p class="text-sm text-gray-500 mt-1 whitespace-nowrap">01 Feb, 22 at 5:00 PM</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- js -->
+<script src="js/script.js"></script>
+<script src="js/services.js"></script>
+
+</body>
+</html>

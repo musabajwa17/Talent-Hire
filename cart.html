@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OndaClock </title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Font Awesome CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+
+</head>
+<body class="bg-white">
+
+  <!--/////////////////////////////////////// Navbar -->
+ <nav class="border-b">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between h-16 items-center">
+        <!-- Logo -->
+        <div class="flex items-center">
+          <span class="text-2xl font-bold">
+            <span class="text-blue-900">Onda</span><span class="text-cyan-400">clock</span>
+          </span>
+        </div>
+
+        <!-- Desktop Menu -->
+        <div class="hidden md:flex space-x-8 items-center">
+          <a href="index.html" class="text-blue-600 font-medium">Home</a>
+          <a href="categories.html" class="text-gray-800">Categories</a>
+          <a href="services.html" class="text-gray-800">Services</a>
+        <div class="flex space-x-4 items-center">
+    <a href="clientProfile.html" class="cursor-pointer">
+        <img src="assets/icon1.png" alt="user" class="w-5 h-5">
+    </a>
+    <a href="chat.html" class="cursor-pointer">
+        <img src="assets/icon2.png" alt="msg" class="w-5 h-5">
+    </a>
+    <div class="relative">
+        <img src="assets/icon3.png" alt="Notifications" class="w-5 h-5 cursor-pointer" id="notificationsIcon">
+        <div id="notificationsDropdown" class="absolute top-full right-0 mt-2 w-48 bg-white border border-gray-200 rounded-md shadow-md hidden">
+            <ul class="py-2">
+                <li><a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Notification 1</a></li>
+                <li><a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Notification 2</a></li>
+                <li><a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Notification 3</a></li>
+                </ul>
+        </div>
+    </div>
+</div>
+        </div>
+
+        <!-- Mobile Hamburger -->
+        <div class="md:hidden flex items-center">
+          <button id="menu-btn" class="focus:outline-none">
+            <svg class="w-6 h-6 text-gray-800" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="md:hidden hidden px-4 pb-4">
+      <a href="index.html" class="block py-2 text-blue-600 font-medium">Home</a>
+      <a href="categories.html" class="block py-2 text-gray-800">Categories</a>
+      <a href="services.html" class="block py-2 text-gray-800">Services</a>
+      <div class="flex space-x-4 py-2 text-gray-600 text-lg">
+        <img src="assets/icon1.png" alt="Cart" class="w-5 h-5">
+  <img src="assets/icon2.png" alt="User" class="w-5 h-5">
+  <img src="assets/icon3.png" alt="Notifications" class="w-5 h-5">
+      </div>
+    </div>
+  </nav>
+<!--/////////////////////////////////// cart section -->
+  
+<div class="max-w-4xl mx-auto p-6 bg-white  mt-10 mb-10">
+
+  <!-- Step Progress -->
+<div class="flex flex-wrap justify-center space-x-6 mb-8">
+  <div class="flex items-center mb-4 sm:mb-0">
+    <div class="w-10 h-10 rounded-full bg-blue-500 text-white flex items-center justify-center">1</div>
+    <p class="ml-2 text-blue-500">Basic Information</p>
+  </div>
+  <div class="flex items-center mb-4 sm:mb-0">
+    <div class="w-10 h-10 rounded-full bg-blue-500 text-white flex items-center justify-center">2</div>
+    <p class="ml-2 text-blue-500">Work Details</p>
+  </div>
+  <div class="flex items-center mb-4 sm:mb-0">
+    <div class="w-10 h-10 rounded-full bg-gray-300 text-gray-500 flex items-center justify-center">3</div>
+    <p class="ml-2 text-gray-500">Payment Method</p>
+  </div>
+</div>
+
+
+  <!-- Form Content -->
+  <div class="space-y-6">
+    <div class="flex items-center space-x-4">
+      <img src="assets/worker.png" alt="Profile Picture" class="w-16 h-16 rounded-full border-2 border-blue-500">
+      <p class="font-semibold text-xl">John Doe</p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      <div>
+        <label for="email" class="block text-gray-700 font-medium">Enter email Address</label>
+        <input type="email" id="email" class="mt-2 p-3 w-full border border-[#2B87D3] bg-blue-100 rounded-md focus:ring-2 focus:ring-blue-500" placeholder="Enter email Address">
+      </div>
+
+      <div>
+        <label for="contact" class="block text-gray-700 font-medium">Enter Contact Number</label>
+        <input type="text" id="contact" class="mt-2 p-3 w-full border border-[#2B87D3] bg-blue-100 rounded-md focus:ring-2 focus:ring-blue-500" placeholder="Enter Contact Number">
+      </div>
+
+      <div class="grid grid-cols-2 gap-4">
+        <div>
+          <label for="date" class="block text-gray-700 font-medium">Select Date</label>
+          <input type="date" id="date" class="mt-2 p-3 w-full border border-[#2B87D3] bg-blue-100 rounded-md focus:ring-2 focus:ring-blue-500">
+        </div>
+
+        <div>
+          <label for="time" class="block text-gray-700 font-medium">Select Time</label>
+          <input type="time" id="time" class="mt-2 p-3 w-full border border-[#2B87D3] bg-blue-100 rounded-md focus:ring-2 focus:ring-blue-500">
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <label class="block text-gray-700 font-medium">Select House Type</label>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-2">
+        <button class="p-3 text-sm border border-gray-300 rounded-full focus:ring-2 focus:ring-blue-500 active:bg-blue-200 hover:bg-blue-100">House</button>
+        <button class="p-3 text-sm border border-gray-300 rounded-full focus:ring-2 focus:ring-blue-500 active:bg-blue-200 hover:bg-blue-100">Mansion</button>
+        <button class="p-3 text-sm border border-gray-300 rounded-full focus:ring-2 focus:ring-blue-500 active:bg-blue-200 hover:bg-blue-100">Bungalow</button>
+        <button class="p-3 text-sm border border-gray-300 rounded-full focus:ring-2 focus:ring-blue-500 active:bg-blue-200 hover:bg-blue-100">Cottage</button>
+      </div>
+    </div>
+
+    <div>
+      <label class="block text-gray-700 font-medium">Select Rooms</label>
+      <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 mt-2">
+        <button class="p-3 text-sm border border-gray-300 rounded-full focus:ring-2 focus:ring-blue-500 active:bg-blue-200 hover:bg-blue-100">One</button>
+        <button class="p-3 text-sm border border-gray-300 rounded-full focus:ring-2 focus:ring-blue-500 active:bg-blue-200 hover:bg-blue-100">Two</button>
+        <button class="p-3 text-sm border border-gray-300 rounded-full focus:ring-2 focus:ring-blue-500 active:bg-blue-200 hover:bg-blue-100">Three</button>
+        <button class="p-3 text-sm border border-gray-300 rounded-full focus:ring-2 focus:ring-blue-500 active:bg-blue-200 hover:bg-blue-100">Four</button>
+        <button class="p-3 text-sm border border-gray-300 rounded-full focus:ring-2 focus:ring-blue-500 active:bg-blue-200 hover:bg-blue-100">Five</button>
+      </div>
+    </div>
+
+    <div>
+      <div class="flex justify-between items-center">
+        <label class="text-gray-700 font-medium">Extras</label>
+        <button class="text-blue-500 hover:text-blue-700">+ Add</button>
+      </div>
+
+      <div id="extras-list" class="space-y-2 mt-4">
+        <div class="flex justify-between items-center">
+          <span>Laundry</span>
+          <button class="text-red-500 hover:text-red-700">Remove</button>
+        </div>
+        <div class="flex justify-between items-center">
+          <span>Dishes</span>
+          <span class="font-semibold">+50$</span>
+        </div>
+      </div>
+      
+    </div>
+
+    <!-- Submit Section -->
+    <div class="flex justify-between items-center mb-6">
+      <a href="workerProfile.html" class="text-blue-500 hover:text-blue-700 font-semibold text-lg">
+        &#8592; Back
+      </a>
+      <a href="payment.html" class="bg-blue-500 text-white px-4 py-2 rounded-md hover:bg-blue-600 transition">
+        Submit
+      </a>
+    </div>
+  </div>
+</div>
+
+
+  <!-- js -->
+<script src="js/script.js"></script>
+
+</body>
+</html>
